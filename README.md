@@ -1,1 +1,1 @@
-"# flutter-cic" 
+**Event & Workshop Booking Manager**
